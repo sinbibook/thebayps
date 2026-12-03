@@ -568,11 +568,6 @@ class IndexMapper extends BaseDataMapper {
                     <div class="signature-slide-image">
                         <img src="${img.url}" alt="${img.description || ''}" loading="lazy">
                     </div>
-                    <div class="signature-slide-content">
-                        <span class="quote-mark quote-top">"</span>
-                        <h3 class="signature-slide-title">${img.description || ''}</h3>
-                        <span class="quote-mark quote-bottom">"</span>
-                    </div>
                 `;
                 slidesContainer.appendChild(slideElement);
             });
@@ -583,11 +578,6 @@ class IndexMapper extends BaseDataMapper {
             slideElement.innerHTML = `
                 <div class="signature-slide-image">
                     <img src="" alt="특색 이미지" class="empty-image-placeholder">
-                </div>
-                <div class="signature-slide-content">
-                    <span class="quote-mark quote-top">"</span>
-                    <h3 class="signature-slide-title">시그니처 섹션 설명</h3>
-                    <span class="quote-mark quote-bottom">"</span>
                 </div>
             `;
             slidesContainer.appendChild(slideElement);
